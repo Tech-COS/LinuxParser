@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "cstdio": "c",
+        "cwchar": "c",
+        "parse.h": "c",
+        "headers.h": "c"
+    }
+}
